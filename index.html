@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CareerPath AI — explore career paths, skills, and learning roadmaps.">
+<title>CareerPath AI | Find Your Direction</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a30;--panel2:#17223d;--text:#eef3ff;--muted:#aab6d3;--line:#263451;--a:#7c8cff;--b:#43d6c5;--pink:#d58bff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#20265a 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.6}
+.wrap{width:min(1120px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.brand{font-size:1.25rem;font-weight:800;letter-spacing:-.5px}.brand span{color:var(--b)}nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.94rem}nav a:hover{color:white}
+.hero{padding:76px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}.eyebrow{color:var(--b);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.76rem}.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;letter-spacing:-2.5px;margin:14px 0 20px}.gradient{background:linear-gradient(90deg,var(--b),#9b9dff,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:1.08rem;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:0;border-radius:12px;padding:13px 19px;font-weight:750;cursor:pointer;text-decoration:none;display:inline-block}.primary{background:linear-gradient(110deg,var(--a),#9c7cff);color:white}.secondary{border:1px solid var(--line);color:var(--text);background:#111a30}.orb{min-height:310px;border:1px solid #35416a;border-radius:28px;background:linear-gradient(145deg,#1b2850,#11182e);display:grid;place-items:center;position:relative;overflow:hidden}.orb:before,.orb:after{content:"";position:absolute;border-radius:50%;filter:blur(1px)}.orb:before{width:220px;height:220px;background:radial-gradient(circle,#6b7cff88,transparent 68%);top:15px;right:5px}.orb:after{width:190px;height:190px;background:radial-gradient(circle,#38d7c488,transparent 68%);bottom:-35px;left:-20px}.orbit{width:190px;height:190px;border:1px solid #8392ff88;border-radius:50%;display:grid;place-items:center;position:relative;z-index:1}.core{width:105px;height:105px;border-radius:28px;background:linear-gradient(145deg,#7e8cff,#40d7c5);display:grid;place-items:center;font-size:2.6rem;box-shadow:0 0 55px #7184ff66}.float{position:absolute;z-index:2;background:#202c4b;border:1px solid #46547a;padding:9px 13px;border-radius:12px;font-size:.82rem}.f1{top:45px;left:24px}.f2{right:20px;bottom:48px}.f3{left:28px;bottom:35px}
+section{padding:48px 0}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:2rem;margin:6px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel),#10172a);border:1px solid var(--line);border-radius:18px;padding:22px}.ico{font-size:1.7rem}.card h3{margin:9px 0 5px}.card p{color:var(--muted);margin:0;font-size:.94rem}
+.tool{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px;align-items:start}.formbox,.resultbox{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}.formbox h3,.resultbox h3{margin-top:0}.field{margin:15px 0}.field label{display:block;color:var(--muted);font-size:.9rem;margin-bottom:7px}.field select,.field input{width:100%;padding:12px;border-radius:10px;background:#0c1428;border:1px solid #34415e;color:var(--text);font:inherit}.resultbox{min-height:320px}.placeholder{color:var(--muted);padding:35px 10px;text-align:center}.pill{display:inline-block;background:#24345a;color:#b9c5ff;padding:5px 10px;border-radius:30px;font-size:.78rem;margin:3px}.roadmap{padding-left:20px}.roadmap li{margin:10px 0;color:var(--muted)}.roadmap strong{color:var(--text)}.resource a{color:#91a6ff}.footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.88rem;text-align:center}
+@media(max-width:800px){.hero,.tool{grid-template-columns:1fr}.hero{padding-top:45px}.grid{grid-template-columns:1fr 1fr}nav a{margin-left:10px}.orb{min-height:260px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}nav a{font-size:.82rem;margin-left:8px}.brand{font-size:1.05rem}.hero h1{letter-spacing:-1.5px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <div class="brand">CareerPath <span>AI</span></div>
+  <nav><a href="#features">Features</a><a href="#explore">Explore</a><a href="#about">About</a></nav>
+</header>
+<main>
+<section class="wrap hero">
+ <div>
+  <div class="eyebrow">Your future, your direction</div>
+  <h1>Turn your interests into a <span class="gradient">career path.</span></h1>
+  <p>Discover career ideas, understand the skills you need, and follow a simple learning roadmap — all in one place.</p>
+  <div class="actions"><a class="btn primary" href="#explore">Explore careers →</a><a class="btn secondary" href="#features">See how it works</a></div>
+ </div>
+ <div class="orb" aria-label="CareerPath AI illustration">
+  <div class="float f1">✦ Skill discovery</div><div class="float f2">↗ Your roadmap</div><div class="float f3">◎ Career goals</div>
+  <div class="orbit"><div class="core">✧</div></div>
+ </div>
+</section>
+<section id="features" class="wrap">
+ <div class="section-head"><div class="eyebrow">What you can do</div><h2>A clearer way to plan ahead</h2><p>Simple tools to help you take your next step.</p></div>
+ <div class="grid">
+  <article class="card"><div class="ico">🧭</div><h3>Career Discovery</h3><p>Explore career directions based on your interests and favourite subjects.</p></article>
+  <article class="card"><div class="ico">🧩</div><h3>Skill Suggestions</h3><p>See useful skills to begin learning for your selected career area.</p></article>
+  <article class="card"><div class="ico">🗺️</div><h3>Learning Roadmap</h3><p>Follow beginner-friendly milestones and build your knowledge step by step.</p></article>
+ </div>
+</section>
+<section id="explore" class="wrap">
+ <div class="section-head"><div class="eyebrow">Try the career guide</div><h2>Find a direction to explore</h2><p>Choose your interests to get a suggested path.</p></div>
+ <div class="tool">
+  <form class="formbox" id="careerForm">
+   <h3>Tell us what you enjoy</h3>
+   <div class="field"><label for="interest">Main interest</label><select id="interest"><option value="technology">Technology & computers</option><option value="creative">Art & creativity</option><option value="business">Business & leadership</option><option value="science">Science & discovery</option><option value="people">Helping and working with people</option></select></div>
+   <div class="field"><label for="strength">Your strongest skill</label><select id="strength"><option value="problem">Problem solving</option><option value="creative">Creative thinking</option><option value="communication">Communication</option><option value="analysis">Analysis and research</option></select></div>
+   <div class="field"><label for="level">Your current level</label><select id="level"><option>Beginner</option><option>Some experience</option><option>Intermediate</option></select></div>
+   <button class="btn primary" type="submit">Generate my career path →</button>
+  </form>
+  <div class="resultbox" id="result" aria-live="polite"><div class="placeholder"><div style="font-size:2.2rem">✧</div><h3>Your career guide will appear here</h3><p>Select your interests and press “Generate my career path”.</p></div></div>
+ </div>
+</section>
+<section id="about" class="wrap">
+ <div class="section-head"><div class="eyebrow">About the project</div><h2>Small steps. Meaningful progress.</h2><p>CareerPath AI is an educational career-exploration demo. Its suggestions are starting points, not professional or guaranteed career predictions.</p></div>
+</section>
+</main>
+<footer class="footer"><div class="wrap">© 2026 CareerPath AI · Educational project demo</div></footer>
+<script>
+const paths={
+ technology:{title:"Technology Explorer",desc:"You may enjoy exploring how digital products and intelligent systems are built.",roles:["Web Developer","AI / Machine Learning Learner","Data Analyst"],skills:["Python basics","HTML, CSS & JavaScript","Logical problem solving","Working with data"],steps:["Learn computer and programming fundamentals.","Build a simple personal website.","Try a beginner Python or data project.","Create a small portfolio and keep improving."]},
+ creative:{title:"Creative Digital Designer",desc:"You may enjoy turning ideas into useful and engaging visual experiences.",roles:["UI/UX Designer","Graphic Designer","Digital Content Creator"],skills:["Visual communication","Design fundamentals","Figma or similar design tools","User-focused thinking"],steps:["Study colour, layout and typography basics.","Recreate a simple app screen as practice.","Learn a design tool and collect feedback.","Build a portfolio of three original designs."]},
+ business:{title:"Business & Innovation Explorer",desc:"You may enjoy planning ideas, understanding customers and organizing projects.",roles:["Business Analyst","Entrepreneurship Learner","Project Coordinator"],skills:["Communication","Basic finance","Research","Planning and teamwork"],steps:["Learn basic business concepts.","Choose a product or service and research its audience.","Prepare a simple business plan.","Present your idea and improve it using feedback."]},
+ science:{title:"Science & Data Explorer",desc:"You may enjoy asking questions, testing ideas and learning from evidence.",roles:["Research Assistant","Data Analyst","Environmental Science Learner"],skills:["Mathematics foundations","Observation","Data literacy","Scientific communication"],steps:["Strengthen maths and science foundations.","Learn how to record and interpret data.","Complete a small research-based project.","Present your findings clearly."]},
+ people:{title:"People & Community Explorer",desc:"You may enjoy supporting others, sharing knowledge and solving community problems.",roles:["Teacher / Educator","Community Project Coordinator","Human Resources Learner"],skills:["Active listening","Communication","Teamwork","Organization"],steps:["Explore subjects and causes you care about.","Practise clear speaking and writing.","Volunteer for a school or community activity.","Reflect on what you learned and build experience."]}
+};
+document.getElementById("careerForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const key=document.getElementById("interest").value, strength=document.getElementById("strength").value, level=document.getElementById("level").value, p=paths[key];
+ const extra={problem:"Problem solving",creative:"Creative thinking",communication:"Communication",analysis:"Analysis and research"}[strength];
+ document.getElementById("result").innerHTML=`<div class="eyebrow">Your suggested direction · ${level}</div><h2 style="margin:7px 0">${p.title}</h2><p style="color:var(--muted)">${p.desc}</p><h3>Career ideas</h3><div>${p.roles.map(x=>`<span class="pill">${x}</span>`).join("")}</div><h3>Skills to develop</h3><div>${[...p.skills,extra].filter((x,i,a)=>a.indexOf(x)===i).map(x=>`<span class="pill">${x}</span>`).join("")}</div><h3>Your beginner roadmap</h3><ol class="roadmap">${p.steps.map(x=>`<li>${x}</li>`).join("")}</ol><p style="font-size:.82rem;color:var(--muted)">Tip: Explore these options further and talk with a teacher or career adviser before making important decisions.</p>`;
+});
+</script>
+</body>
+</html>
